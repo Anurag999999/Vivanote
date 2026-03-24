@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core UI Colors -->
+    <color name="primary">#6200EE</color>
+    <color name="primary_dark">#4B00D1</color>
+    <color name="accent">#03DAC6</color>
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+
+    <color name="text_primary">#202124</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="divider">#DDDDDD</color>
+
+    <!-- Note Card Colors (Pastel & Modern) -->
+    <color name="note_default">#FFFFFF</color>
+    <color name="note_red">#F28B82</color>
+    <color name="note_orange">#FBBC04</color>
+    <color name="note_yellow">#FFF475</color>
+    <color name="note_green">#CCFF90</color>
+    <color name="note_teal">#A7FFEB</color>
+    <color name="note_blue">#CBF0F8</color>
+    <color name="note_dark_blue">#AECBFA</color>
+    <color name="note_purple">#D7AEFB</color>
+    <color name="note_pink">#FDCFE8</color>
+    <color name="note_brown">#E6C9A8</color>
+    <color name="note_gray">#E8EAED</color>
+
+    <!-- Highlight Colors (Vivid) -->
+    <color name="hl_yellow">#FFFF00</color>
+    <color name="hl_green">#00FF00</color>
+    <color name="hl_blue">#00FFFF</color>
+    <color name="hl_pink">#FF00FF</color>
+    <color name="hl_orange">#FFA500</color>
+</resources>
